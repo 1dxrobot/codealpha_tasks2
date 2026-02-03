@@ -1,0 +1,135 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+.container {
+    width: 40%;
+    margin: auto;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+input, textarea, button {
+    display: block;
+    margin: 10px 0;
+    width: 100%;
+}
+button {
+    background-color: #5cb85c;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+button:hover {
+    background-color: #4cae4c;
+}
+.result {
+    margin-top: 20px;
+    padding: 10px;
+    border-radius: 4px;
+}
+.result.safe {
+    background-color: #dff0d8;
+    color: #3c763d;
+}
+.result.risky {
+    background-color: #f2dede;
+    color: #a94442;
+}
+.result.unknown {
+    background-color: #fcf8e3;
+    color: #8a6d3b;
+}
+.progress-bar {
+    width: 100%;
+    background-color: #e0e0e0;
+    border-radius: 4px;
+    overflow: hidden;
+    margin-top: 10px;
+}
+.progress-bar-fill {
+    height: 20px;
+    background-color: #5cb85c;
+    width: 0;
+    transition: width 0.5s;
+}
+.progress-bar-fill.risky {
+    background-color: #d9534f;
+}
+.progress-bar-fill.unknown {
+    background-color: #f0ad4e;
+}
+.progress-bar-text {
+    text-align: center;
+    color: white;
+    font-weight: bold;
+    line-height: 20px;
+}
+.progress-bar-text.risky {
+    color: white;
+}
+.progress-bar-text.unknown {
+    color: white;
+}
+.progress-bar-fill.safe {
+    background-color: #5cb85c;
+}
+.progress-bar-text.safe {
+    color: white;
+}
+.progress-bar-fill {
+    height: 20px;
+    background-color: #5cb85c;
+    width: 0;
+    transition: width 0.5s;
+}
+.progress-bar-text {
+    text-align: center;
+    color: white;
+    font-weight: bold;
+    line-height: 20px;
+}
+.progress-bar-fill.risky {
+    background-color: #d9534f;
+}
+.progress-bar-text.risky {
+    color: white;
+}
+.progress-bar-fill.unknown {
+    background-color: #f0ad4e;
+}
+.progress-bar-text.unknown {
+    color: white;
+}
+.progress-bar-fill.safe {
+    background-color: #5cb85c;
+}
+.progress-bar-text.safe {
+    color: white;
+}
+.progress-bar-fill {
+    height: 20px;
+    background-color: #5cb85c;
+    width: 0;
+    transition: width 0.5s;
+}
+.progress-bar-text {
+    text-align: center;
+    color: white;
+    font-weight: bold;
+    line-height: 20px;
+}
+
+.progress-bar-fill.risky {
+    background-color: #d9534f;
+}
+.progress-bar-text.risky {
+    color: white;
+}
+.progress-bar-fill.unknown {
+    background-color: #f0ad4e;
+}
